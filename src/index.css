@@ -1,0 +1,98 @@
+body {
+  /* background-color: rgb(0, 0, 0); */
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.conatinerInput {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#text {
+  padding: 0.7rem;
+  background-color: rgba(0, 0, 0);
+  color: white;
+  border-radius: 8px;
+  border: none;
+  font-size: 1.2rem;
+}
+.conatinerInput button {
+  padding: 0.7rem;
+  border-radius: 9px;
+  border: none;
+  margin-left: 0.6rem;
+}
+.conatinerInput button:hover {
+  box-shadow: 2px 1px 2px 2px rgba(0, 0, 0, 0.418);
+}
+#text:focus {
+  outline: none;
+}
+
+.note {
+  color: white;
+  background-color: black;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  height: 400px;
+  width: 500px;
+  border: 1px solid rgba(177, 95, 95, 0.589);
+  box-shadow: 1px 2px 9px 3px rgba(177, 95, 95, 0.589);
+  border-radius: 10px;
+  padding: 2rem;
+  overflow-y: scroll;
+}
+.note::-webkit-scrollbar-track {
+  /* border: 1px solid rgba(241, 233, 233, 0.199); */
+  padding: 2px 0;
+  background-color: rgba(224, 70, 224, 0.226);
+}
+.note::-webkit-scrollbar {
+  width: 10px;
+}
+.note::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  background-color: #737272;
+  border: 1px solid #000;
+}
+.listNote {
+  word-break: break-word;
+  width: 200px;
+  padding: 1.6rem;
+}
+.noteValues {
+  display: flex;
+  font-size: 1.1rem;
+
+  justify-content: space-around;
+}
+.btn button {
+  background-color: rgba(0, 0, 0, 0.151);
+  color: white;
+  border: 1px solid rgba(241, 233, 233, 0.199);
+
+  margin-left: 1rem;
+  font-size: 1rem;
+  font-family: monospace;
+  padding: 0.2rem 0.4rem;
+  border-radius: 5px;
+}
+.btn button:hover {
+  border: 1px solid rgba(241, 233, 233, 0.199);
+  box-shadow: 2px 2px 0 2px rgba(241, 233, 233, 0.199);
+}
+.noteLength {
+  background-color: rgba(141, 131, 131, 0.37);
+  padding: 0.08rem 0.7rem;
+  border: 1px solid rgba(141, 131, 131, 0.37);
+  border-radius: 12px;
+  font-size: 0.87rem;
+  height: 20px;
+}
