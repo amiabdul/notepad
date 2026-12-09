@@ -50,14 +50,14 @@ body {
 }
 .note::-webkit-scrollbar-track {
   /* border: 1px solid rgba(241, 233, 233, 0.199); */
-  padding: 2px 0;
-  background-color: rgba(224, 70, 224, 0.226);
+  /* padding: 2px 0; */
+  background-color: rgba(99, 97, 99, 0.226);
 }
 .note::-webkit-scrollbar {
-  width: 10px;
+  width: 5px;
 }
 .note::-webkit-scrollbar-thumb {
-  border-radius: 10px;
+  border-radius: 12px;
   box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
   background-color: #737272;
   border: 1px solid #000;
